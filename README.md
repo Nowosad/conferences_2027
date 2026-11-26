@@ -11,6 +11,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
 
 ## Asia
 
+  - Spatial Statistics 2027, https://www.elsevier.com/en-gb/events/conferences/all/spatial-statistics, Beijing, 22--25 July 2027
   - GIScience 2027, https://geods.github.io/GIScience2027/, Shanghai, 18--22 October 2027
 
 ## Europe
@@ -24,6 +25,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
   - Machine Learning for Earth Observation Conference, https://ml4eo.org/, Exeter, 14--16 June 2027
   - The 30th AGILE Conference, https://agile-gi.eu/conference-2027, Lund, 21--24 June 2027
   - GeoAI 2027, https://2027.geoaiconference.org/, London, 29 June--2 July 2027
+  - Joint Urban Remote Sensing Event (JURSE) 2027, https://www.jurse2027.org/, Amsterdam, 30 June--2 July 2027
   - AGIT 2027, https://agit.at/en/, Salzburg, 7--8 July 2027
   - IGARSS 2027, https://2027.ieeeigarss.org/, Reykjavík, 11--16 July 2027
   - 33rd International Cartographic Conference, https://icc2027.org/, Warsaw, 18--23 July 2027
@@ -40,8 +42,8 @@ For links to conference lists from other years, see [the main **Geospatial Confe
 ## Oceania
 
 ## South America
-  
-  <!-- - State of the Map 2027, https://2027.stateofthemap.org/, Bogotá, July 2027 -->
+
+  - State of the Map 2027, https://blog.openstreetmap.org/2026/11/15/announcing-sotm-2027-in-bogota/, Bogotá, 2--4 July 2027
   - 12th IALE World Congress, https://iale2027.com/, Valparaíso and Viña del Mar, Chile, 8--12 November 2027
 
 ## Similar lists
