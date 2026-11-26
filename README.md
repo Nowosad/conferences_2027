@@ -30,6 +30,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
   - FOSS4G 2027, https://2027.foss4g.org/, Bristol, 23--29 August 2027
   - European Colloquium on Theoretical and Quantitative Geography (ECTQG) 2027, https://ectqg2027.sciencesconf.org/, Avignon, 31 August--4 September 2027
   - The ISPRS Geospatial Week, https://www.isprs.org/society/gsw.aspx, Warsaw, 19--24 September 2027
+  - EcoSummit and ISEM Joint Conference 2027, https://ecosummit-isem.com/, Edinburgh, 10--15 October 2027
 
 ## North America
 
@@ -41,6 +42,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
 ## South America
   
   <!-- - State of the Map 2027, https://2027.stateofthemap.org/, Bogotá, July 2027 -->
+  - 12th IALE World Congress, https://iale2027.com/, Valparaíso and Viña del Mar, Chile, 8--12 November 2027
 
 ## Similar lists
 
