@@ -44,6 +44,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
 ## South America
 
   - State of the Map 2027, https://blog.openstreetmap.org/2026/11/15/announcing-sotm-2027-in-bogota/, Bogotá, 2--4 July 2027
+  - useR! 2027, https://user2027.r-project.org/, Santiago, Chile, 20--23 July 2027
   - 12th IALE World Congress, https://iale2027.com/, Valparaíso and Viña del Mar, Chile, 8--12 November 2027
 
 ## Similar lists
