@@ -38,6 +38,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
 
   - North Carolina GIS Conference 2027, <https://ncgisconference.com/>, Winston Salem, NC, USA, 3-5 February 2027  
   - NSGIC Annual Conference 2027, https://nsgic.org/events/2027-nsgic-annual-conference/, Oklahoma City, OK, USA, 19--24 September 2027
+  - International Conference on Discrete Global Grid Systems (DGGSCon) 2027, https://dggscon.org/, Banff, Alberta, Canada, 25--27 October 2027
 
 ## Oceania
 
