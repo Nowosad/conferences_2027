@@ -13,6 +13,7 @@ For links to conference lists from other years, see [the main **Geospatial Confe
 
   - Spatial Statistics 2027, https://www.elsevier.com/en-gb/events/conferences/all/spatial-statistics, Beijing, 22--25 July 2027
   - GIScience 2027, https://geods.github.io/GIScience2027/, Shanghai, 18--22 October 2027
+  - IUGG 2027 General Assembly, https://iugg2027korea.org/, Incheon, 16--22 July 2027
 
 ## Europe
 
